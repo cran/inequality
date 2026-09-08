@@ -1,11 +1,11 @@
 Package: inequality
 Title: Inequality Measurement, Decomposition, and Poverty Analysis
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Tools for measuring income and wealth inequality. Computes the
     Gini coefficient with bootstrap or asymptotic confidence intervals
-    following Davidson (2009) <doi:10.1016/j.jeconom.2008.09.011>, the
+    following Davidson (2009) <doi:10.1016/j.jeconom.2008.11.004>, the
     extended S-Gini family, Theil T and L indices (generalised entropy
     family), the Atkinson index, the Kolm absolute inequality index, Palma
     ratio, Hoover index, percentile ratios, and Lorenz curves. Supports
@@ -24,13 +24,14 @@ Encoding: UTF-8
 Language: en-US
 RoxygenNote: 7.3.3
 Imports: cli (>= 3.6.0), grDevices, graphics, stats
-Suggests: testthat (>= 3.0.0)
+Suggests: ineq, testthat (>= 3.0.0)
 Config/testthat/edition: 3
-URL: https://github.com/charlescoverdale/inequality
+URL: https://charlescoverdale.github.io/inequality/,
+        https://github.com/charlescoverdale/inequality
 BugReports: https://github.com/charlescoverdale/inequality/issues
 NeedsCompilation: no
-Packaged: 2026-04-14 06:21:07 UTC; charlescoverdale
+Packaged: 2026-09-08 07:04:32 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-04-20 18:50:02 UTC
+Date/Publication: 2026-09-08 07:20:10 UTC
