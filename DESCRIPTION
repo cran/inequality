@@ -1,6 +1,6 @@
 Package: inequality
 Title: Inequality Measurement, Decomposition, and Poverty Analysis
-Version: 0.2.1
+Version: 0.2.2
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com", role = c("aut", "cre"))
 Description: Tools for measuring income and wealth inequality. Computes the
@@ -30,8 +30,8 @@ URL: https://charlescoverdale.github.io/inequality/,
 BugReports: https://github.com/charlescoverdale/inequality/issues
 Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-11-01 14:09:49 UTC; charlescoverdale
+Packaged: 2026-12-05 19:42:53 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-11-01 16:30:02 UTC
+Date/Publication: 2026-12-05 20:10:09 UTC

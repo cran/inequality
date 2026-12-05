@@ -1,7 +1,7 @@
-8b29dc49c323c8fdccd6641499f59d48 *DESCRIPTION
+23072a108f96e8b850afe4740714c246 *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 a8593b2f8935f07bdc0a633c44e37965 *NAMESPACE
-2e9b26c53808d84a6098347d29eb9e0d *NEWS.md
+007f5889735e63437926723eb4d6663a *NEWS.md
 258c8ccac0811be0642d97933963a1da *R/atkinson.R
 9cb7b5b60fb85ca0efe449523a32955c *R/compare.R
 3101a8a2086a776f92c6165a51375c87 *R/concentration.R
@@ -10,7 +10,7 @@ efdd4bb7e1ab7906441ed7b45f1eb936 *R/gini.R
 cb38effbb65fb9a5abd7d5e8de1b991b *R/growth_incidence.R
 1e5906e361fd00e793a3edef2f7a948e *R/hoover.R
 db89a3441dd8f8ee946e3a015f85d245 *R/inequality-package.R
-47cdc2dc32c67037dfedabca40397e90 *R/kakwani.R
+cd6d088a5a269ef151fa4b8bd0cceaf8 *R/kakwani.R
 3323b4946c29718b5270ec48a47a6a71 *R/kolm.R
 ff122dd9692cb91284f47a4140aff7a6 *R/lorenz.R
 565c07171972d8b2b13f466fe3abf4d9 *R/palma.R
@@ -31,7 +31,7 @@ a53f9975077057b85ab25ac48b3836be *R/sgini.R
 bec06887716abb8d43322a15c32cfd70 *man/iq_gini.Rd
 ad669e8a1268fff1f55550baa424f6d1 *man/iq_growth_incidence.Rd
 1947b4d6fbad30e28266644ba8bb2abf *man/iq_hoover.Rd
-9123b759d3f5b32a49c15d3e89ef9d13 *man/iq_kakwani.Rd
+b18314e552240171732d02644308f100 *man/iq_kakwani.Rd
 59507dfd9382720cbb61af2b8bb13a05 *man/iq_kolm.Rd
 524f2f27a98a8dcb1a2f77f1229f32ff *man/iq_lorenz.Rd
 42b6830c968088341b1c42923d512e2d *man/iq_palma.Rd
@@ -54,7 +54,7 @@ e90f164ce7b5b11db0ff0fcce521db0f *tests/testthat/test-cross-package.R
 50073b5526c6d915609feef66e652a99 *tests/testthat/test-gini.R
 4c51c51dc00c48040282743dca89f41c *tests/testthat/test-growth_incidence.R
 01d9ebfc8d1c92a32a3e3a13083cadc6 *tests/testthat/test-hoover.R
-0a0e7ff8838b18f4abe93898002c976e *tests/testthat/test-kakwani.R
+b4e30ddb3c9271d138355a8efcb34bec *tests/testthat/test-kakwani.R
 d61de93e754f803be153a52bb22d29e0 *tests/testthat/test-kolm.R
 765a19065ee2f1b21c8199b605aca054 *tests/testthat/test-lorenz.R
 cae3f63d46d80aab23cddd508fc063d8 *tests/testthat/test-palma.R
